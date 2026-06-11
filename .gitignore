@@ -1,0 +1,11 @@
+# 기본적으로 모든 것을 무시하고, 소스코드만 추적한다 (데이터/모델/세션/녹음/venv 등 제외)
+/*
+
+# 추적할 항목만 화이트리스트
+!/.gitignore
+!/.env.example
+!/README.md
+!/*.py
+!/*.sh
+!/*.md
+!/requirements.txt
